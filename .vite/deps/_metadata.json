@@ -1,0 +1,23 @@
+{
+  "hash": "c05896c9",
+  "browserHash": "f56bf0c2",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "78ae7197",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "aeb19d99",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-QWUGHUAX": {
+      "file": "chunk-QWUGHUAX.js"
+    }
+  }
+}
